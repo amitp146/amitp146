@@ -4,10 +4,10 @@
 
 I'm a Senior Frontend Developer with **11+ years of experience** in software development, specializing in building modern, scalable, and user-friendly web applications.
 
-  • 💻 Specializing in **Vue.js, Vue 3, JavaScript, and TypeScript**
-  • ⚛️ Experienced in modern frontend development and component-based architecture
-  • 🚀 Passionate about writing clean, maintainable, and efficient code
-  • 🌱 Continuously learning and exploring modern frontend technologies
+- 💻 Specializing in **Vue.js, Vue 3, JavaScript, and TypeScript**
+- ⚛️ Experienced in modern frontend development and component-based architecture
+- 🚀 Passionate about writing clean, maintainable, and efficient code
+- 🌱 Continuously learning and exploring modern frontend technologies
 
 ---
 
@@ -60,8 +60,8 @@ I'm a Senior Frontend Developer with **11+ years of experience** in software dev
 
 ## 🤝 Connect with Me
 
-  • 💼 [LinkedIn](https://www.linkedin.com/in/amitpatel-vuejs/)
-  • 💻 [GitHub](https://github.com/amitp146)
+- 💼 [LinkedIn](https://www.linkedin.com/in/amitpatel-vuejs/)
+- 💻 [GitHub](https://github.com/amitp146)
 
 ---
 
